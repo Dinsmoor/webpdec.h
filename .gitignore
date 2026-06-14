@@ -1,0 +1,10 @@
+# Upstream libwebp checkout -- fetched on demand by amalgamate.py
+/libwebp/
+
+# Build artifacts
+*.o
+*.raw
+*.ppm
+__pycache__/
+
+# webpdec.h IS committed (it's the deliverable, regenerate with amalgamate.py)
